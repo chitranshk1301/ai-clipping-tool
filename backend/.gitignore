@@ -1,0 +1,28 @@
+# ── Secrets ──────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── Python ───────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ── App data (downloads, renders, job state) ─────────────
+data/
+output/
+uploads/
+*.mp4
+*.mkv
+*.webm
+*.mov
+*.m4a
+*.wav
+
+# ── Logs ─────────────────────────────────────────────────
+*.log
